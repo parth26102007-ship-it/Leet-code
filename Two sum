@@ -1,0 +1,12 @@
+
+ Solution class:
+    def twoSum(self, nums, target):
+        mp = {}
+
+        for i in range(len(nums)):
+            remaining = target - nums[i]
+
+            if remaining in mp:
+                return [mp[remaining], i]
+
+            mp[nums[i]] = i
